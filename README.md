@@ -25,5 +25,5 @@ J’aime construire des projets qu’on peut vraiment utiliser : une application
 ### 📫 Me contacter
 
 - Email : carlchris48@gmail.com
-- LinkedIn : [Chrys Nininahazwe](https://www.linkedin.com/in/carl-chrys/)
-- Portfolio : [carlc44.github.io](https://carlc44.github.io)
+- LinkedIn : [Carl Chrys Nininahazwe](https://www.linkedin.com/in/carl-chrys/)
+
