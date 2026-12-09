@@ -16,7 +16,7 @@ J’aime construire des projets qu’on peut vraiment utiliser : une application
 |---|---|---|
 | [**DIAMOND GYM**](https://github.com/CarlC44/Diamond) | Site et espace de gestion d’une salle de sport : vitrine, comptes à rôles, back-office | PHP · MySQL · Bootstrap |
 | [**Qriosity**](https://github.com/CarlC44/Qriosity) | Exposition de rap et R&B : galerie, billetterie, livre d’or par ticket, procédures stockées | PHP · CodeIgniter 4 · MariaDB |
-| [**FabLab**](https://github.com/CarlC44/FabLab) | Gestion d’un atelier de fabrication, en équipe de 4, couverte par 71 tests unitaires | Java · JUnit 5 |
+| [**FabLab**](https://github.com/CarlC44/FabLab) | Gestion d’un atelier de fabrication, en équipe de 4, couverte des tests unitaires | Java · JUnit 5 |
 | [**Follow**](https://github.com/CarlC44/Follow) | Listes chaînées, table de hachage et découpage de texte, en trois jalons | C |
 | [**Sokoban**](https://github.com/CarlC44/Sokoban) | Jeu de réflexion avec 101 niveaux au format XSB | Python · Tkinter |
 | [**Krypton**](https://github.com/CarlC44/Krypton) · [démo](https://carlc44.github.io/Krypton/) | Site sur la planète Krypton avec un quiz chargé depuis un fichier XML | JavaScript · XML · Bootstrap |
